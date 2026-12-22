@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SĒNAの道具</title>
-<meta name="description" content="小さな面倒を、ひとつずつ消す道具。Small tools that each remove one annoyance.">
-<meta property="og:title" content="SĒNAの道具">
-<meta property="og:description" content="小さな面倒を、ひとつずつ消す道具。">
-<link rel="canonical" href="https://sena10x.github.io/">
-<meta property="og:url" content="https://sena10x.github.io/">
-<meta property="og:image" content="https://sena10x.github.io/og.png">
+<title>SĒNA - Small tools that each remove one annoyance</title>
+<meta name="description" content="Small, free tools by SĒNA. Each one removes one annoyance: resumes, DVD files, caffeine, video framing, PNG alpha. No account needed.">
+<meta property="og:title" content="SĒNA">
+<meta property="og:description" content="Small tools that each remove one annoyance.">
+<link rel="canonical" href="https://sena10x.github.io/portfolio/">
+<meta property="og:url" content="https://sena10x.github.io/portfolio/">
+<meta property="og:image" content="https://sena10x.github.io/portfolio/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230a6cff' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23fff' d='M8 5h16v3H8zM8 12h16v4H12v2h12v9H8v-4h12v-2H8z'/%3E%3C/svg%3E">
@@ -51,16 +51,16 @@ footer strong{font-size:20px}footer p+p{margin-top:8px}footer p{font-size:15px;c
 </style>
 </head>
 <body>
-<nav><b>SĒNA</b><button id="lang" type="button"><span lang="ja">English</span><span lang="en">日本語</span></button></nav>
-<h1><span lang="ja">小さな面倒を、ひとつずつ消す道具。</span><span lang="en">Small tools that each remove one annoyance.</span></h1>
+<nav><b>SĒNA</b><button id="lang" type="button"><span lang="en">日本語</span><span lang="ja">English</span></button></nav>
+<h1><span lang="en">Small tools that each remove one annoyance.</span><span lang="ja">小さな面倒を、ひとつずつ消す道具。</span></h1>
 <main>
 <!--works-->
 </main>
 <footer>
 <strong>神は細部に宿る。</strong>
 <div>
-<p><span lang="ja">どれも無料で、登録はいりません。ファイルや入力した内容は端末の中で処理します。skill-sheetのGitHub下書きだけは、入力したユーザー名をGitHubに問い合わせます。</span><span lang="en">Everything is free and needs no account. Files and entries are processed on your device. Only the optional GitHub draft in skill-sheet sends the username you type to GitHub.</span></p>
-<p><span lang="ja">Web版は、匿名の利用状況をGoogle Analyticsで計測しています。</span><span lang="en">The web tools measure anonymous usage with Google Analytics.</span></p>
+<p><span lang="en">Everything is free and needs no account. Files and entries are processed on your device. Only the optional GitHub draft in skill-sheet sends the username you type to GitHub.</span><span lang="ja">どれも無料で、登録はいりません。ファイルや入力した内容は端末の中で処理します。skill-sheetのGitHub下書きだけは、入力したユーザー名をGitHubに問い合わせます。</span></p>
+<p><span lang="en">The web tools measure anonymous usage with Google Analytics.</span><span lang="ja">Web版は、匿名の利用状況をGoogle Analyticsで計測しています。</span></p>
 <p><a href="https://github.com/SENA10X">GitHub</a></p>
 </div>
 </footer>
@@ -69,11 +69,11 @@ footer strong{font-size:20px}footer p+p{margin-top:8px}footer p{font-size:15px;c
   const root = document.documentElement;
   const set = (l) => { root.lang = l; };
   let saved = null;
-  try { saved = localStorage.getItem('lang'); } catch {}
-  set(saved ?? (navigator.language.startsWith('ja') ? 'ja' : 'en'));
+  try { saved = localStorage.getItem('portfolio-lang'); } catch {}
+  set(saved === 'ja' ? 'ja' : 'en');
   document.getElementById('lang').addEventListener('click', () => {
     set(root.lang === 'ja' ? 'en' : 'ja');
-    try { localStorage.setItem('lang', root.lang); } catch {}
+    try { localStorage.setItem('portfolio-lang', root.lang); } catch {}
   });
 }
 </script>

@@ -1,14 +1,14 @@
-// works.json と art/<name>.svg から index.html を作る。使い方: node build.mjs
+// Builds index.html from works.json and art/<name>.svg. Usage: node build.mjs
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const at = (p) => new URL(p, import.meta.url);
 const esc = (s) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-const both = (ja, en) => `<span lang="ja">${esc(ja)}</span><span lang="en">${esc(en)}</span>`;
+const both = (ja, en) => `<span lang="en">${esc(en)}</span><span lang="ja">${esc(ja)}</span>`;
 
 const works = JSON.parse(readFileSync(at('works.json'), 'utf8'))
   .sort((a, b) => b.date.localeCompare(a.date));
 
-// 3列の端に空きが出ないよう、最新の1件の幅を件数で決める
+// The newest work is as wide as it takes to leave no gap in the three-column grid.
 const lead = { 0: 1, 1: 3, 2: 2 }[works.length % 3];
 
 const card = (w, i) => {
@@ -30,7 +30,7 @@ const card = (w, i) => {
 </a>
 <p>${both(w.ja[1], w.en[1])}</p>
 <p class="go"><a href="${esc(w.url)}">${go}<span class="vh"> ${esc(w.name)}</span></a>${links}</p>
-<p class="meta"><time datetime="${w.date}">${both(`${y}年${m}月${d}日`, en)}</time><span>${esc(w.kind)}</span><span>${esc(w.langs)}</span></p>
+<p class="meta"><time datetime="${w.date}">${both(`${y}年${m}月${d}日`, en)}</time><span>${esc(w.kind)}</span><span>${both(...w.langs)}</span></p>
 </article>`;
 };
 

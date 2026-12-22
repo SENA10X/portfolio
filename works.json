@@ -3,7 +3,7 @@
     "name": "skill-sheet", "date": "2026-10-02", "tone": "blue",
     "url": "https://sena10x.github.io/skill-sheet/",
     "links": { "GitHub": "https://github.com/SENA10X/skill-sheet" },
-    "kind": "Web", "langs": "日本語",
+    "kind": "Web", "langs": ["日本語", "Japanese"],
     "ja": ["履歴書と職務経歴書を、書いたらすぐ出せる形に。", "エンジニア向け。A4の仕上がりを見ながら書いて、PDFで保存できます。"],
     "en": ["A Japanese résumé, ready to hand in.", "For engineers. Write beside an A4 preview and save it as a PDF."]
   },
@@ -11,7 +11,7 @@
     "name": "mp4-to-ifo", "action": "download", "date": "2026-09-24", "tone": "black",
     "url": "https://github.com/SENA10X/mp4-to-ifo/releases",
     "links": { "GitHub": "https://github.com/SENA10X/mp4-to-ifo" },
-    "kind": "Mac (Apple Silicon)・Beta", "langs": "日本語 / English",
+    "kind": "Mac (Apple Silicon), beta", "langs": ["日本語 / 英語", "English / Japanese"],
     "ja": ["「DVDの形式でください」に、すぐ応える。", "MP4を入れるだけで、DVD用のファイルに変換し、ソフト上で検証します。DVDプレーヤーの実機では未検証です。"],
     "en": ["When someone asks for “a DVD file”.", "Drop in an MP4. It converts to DVD-Video and verifies the files in software. Not yet tested on physical players."]
   },
@@ -19,7 +19,7 @@
     "name": "caffeine-check", "date": "2026-09-11", "tone": "grey",
     "url": "https://sena10x.github.io/caffeine-check/",
     "links": { "GitHub": "https://github.com/SENA10X/caffeine-check" },
-    "kind": "Web", "langs": "日本語 / English",
+    "kind": "Web", "langs": ["日本語 / 英語", "English / Japanese"],
     "ja": ["今日のカフェイン、あとどれくらい？", "飲んだものを足すと、1日の目安と比べられます。"],
     "en": ["How much caffeine so far today?", "Add what you drank and compare it with the daily guideline."]
   },
@@ -27,7 +27,7 @@
     "name": "overlay-guide", "date": "2026-09-06", "tone": "grey",
     "url": "https://sena10x.github.io/overlay-guide/",
     "links": { "GitHub": "https://github.com/SENA10X/overlay-guide", "npm": "https://www.npmjs.com/package/overlay-guide" },
-    "kind": "Web / CLI", "langs": "English",
+    "kind": "Web / CLI", "langs": ["英語", "English"],
     "ja": ["動画の構図を、重ねて確かめる。", "三分割やセーフエリアの線を、透明なPNGで書き出します。"],
     "en": ["Check the framing by laying a guide on top.", "Thirds, cinema ratios and safe areas as a transparent PNG."]
   },
@@ -35,7 +35,7 @@
     "name": "strip-alpha", "date": "2026-09-03", "tone": "black",
     "url": "https://sena10x.github.io/strip-alpha/",
     "links": { "GitHub": "https://github.com/SENA10X/strip-alpha", "npm": "https://www.npmjs.com/package/strip-alpha" },
-    "kind": "Web / CLI", "langs": "English",
+    "kind": "Web / CLI", "langs": ["英語", "English"],
     "ja": ["透明情報のせいで、画像が受け付けられない。", "PNGからアルファチャンネルだけを取り除きます。"],
     "en": ["Your PNG was rejected for having alpha.", "Removes the alpha channel. That’s it."]
   }

@@ -1,12 +1,16 @@
-# sena10x.github.io
+# portfolio
 
-SĒNAの道具を並べるページ。 https://sena10x.github.io/
+Small tools by SĒNA, each made to remove one annoyance.
 
-## 作品の足し方
+<https://sena10x.github.io/portfolio/>
 
-1. `works.json` に1件足す。新しい日付のものから順に並ぶ。
-2. 絵を `art/<name>.svg` に置く。なければ名前が大きく出る。
-3. `node build.mjs` で `index.html` を作る。
+English by default, with a button for Japanese.
 
-配布ページへ案内する作品は `"action": "download"` を付ける。
-`index.html` は自動で作られるので、直接は直さない。見た目は `template.html` で直す。
+## Add a work
+
+1. Add an entry to `works.json`. Works are sorted by date, newest first.
+2. Put a drawing at `art/<name>.svg`. Without one, the name is shown large instead.
+3. Run `node build.mjs` to build `index.html`.
+
+Set `"action": "download"` on a work whose link leads to a download page.
+`index.html` is generated, so edit `template.html` to change the look.
