@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SĒNAの道具</title>
+<meta name="description" content="小さな面倒を、ひとつずつ消す道具。Small tools that each remove one annoyance.">
+<meta property="og:title" content="SĒNAの道具">
+<meta property="og:description" content="小さな面倒を、ひとつずつ消す道具。">
+<link rel="canonical" href="https://sena10x.github.io/">
+<meta property="og:url" content="https://sena10x.github.io/">
+<meta property="og:image" content="https://sena10x.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230a6cff' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23fff' d='M8 5h16v3H8zM8 12h16v4H12v2h12v9H8v-4h12v-2H8z'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#ededed);--soft:light-dark(#5f5f5f,#a0a0a0);--line:light-dark(#d8d8d8,#2e2e2e);--link:light-dark(#0a5ce0,#6aa8ff);--grey:light-dark(#e7e9ec,#2a2d32);--black:light-dark(#111,#1d1f22);--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0 auto;max-width:1240px;padding:0 max(4vw,16px);background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;overflow-x:clip}
+:root[lang=ja] [lang=en],:root[lang=en] [lang=ja]{display:none}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid #0a6cff;outline-offset:4px}
+nav{display:flex;justify-content:space-between;align-items:center;padding-block:14px}
+nav b{font:700 18px var(--mono);letter-spacing:.04em}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--ink);height:44px;padding:0 16px;cursor:pointer}
+button:hover{background:var(--ink);color:var(--bg)}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.2;margin:clamp(20px,4vw,48px) 0 clamp(24px,4vw,44px);letter-spacing:-.01em;text-wrap:balance;word-break:auto-phrase}
+main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(32px,4vw,52px) clamp(16px,2vw,28px)}
+.w2{grid-column:span 2}.w3{grid-column:span 3}
+.open{color:inherit;text-decoration:none;display:block}
+.art{height:clamp(220px,25vw,320px);overflow:hidden;display:grid;place-items:center;color:var(--ink)}
+.art svg{width:100%;height:100%;display:block;transition:transform .25s}
+.art b{font:700 clamp(22px,3vw,40px) var(--mono);padding:16px;overflow-wrap:anywhere}
+.blue{background:#0a6cff;color:#fff}.black{background:var(--black);color:#fff}.grey{background:var(--grey)}
+.open:hover svg{transform:scale(1.04)}.open:hover h2{text-decoration:underline;text-underline-offset:4px}
+h2{font:700 17px/1.4 var(--mono);margin:16px 0 4px}
+p{margin:0;max-width:36em;word-break:auto-phrase}
+.need{font-size:18px;font-weight:700;line-height:1.5;margin-bottom:4px}
+.meta{display:flex;flex-wrap:wrap;column-gap:14px;font-size:14px;color:var(--soft)}
+.go{display:flex;flex-wrap:wrap;align-items:center;column-gap:18px;margin:10px 0 6px}
+.go a{display:inline-flex;align-items:center;min-height:44px}
+.go a:first-child{border:1px solid var(--ink);color:var(--ink);text-decoration:none;padding:0 18px;font-weight:700}
+.go a:first-child:hover{background:var(--ink);color:var(--bg)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+footer{border-top:1px solid var(--line);margin-top:clamp(48px,6vw,80px);padding-block:32px 48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 28px}
+footer strong{font-size:20px}footer p+p{margin-top:8px}footer p{font-size:15px;color:var(--soft);max-width:44em}
+@media(max-width:900px){main{grid-template-columns:repeat(2,minmax(0,1fr))}.w2,.w3{grid-column:span 2}article:not(.w2):not(.w3):last-child:nth-child(even){grid-column:auto}.art{height:clamp(220px,36vw,320px)}}
+@media(max-width:560px){main,footer{grid-template-columns:minmax(0,1fr)}.w2,.w3{grid-column:auto}.art{height:62vw}}
+@media(prefers-reduced-motion:reduce){.art svg{transition:none}}
+</style>
+</head>
+<body>
+<nav><b>SĒNA</b><button id="lang" type="button"><span lang="ja">English</span><span lang="en">日本語</span></button></nav>
+<h1><span lang="ja">小さな面倒を、ひとつずつ消す道具。</span><span lang="en">Small tools that each remove one annoyance.</span></h1>
+<main>
+<article class="w2">
+<a class="open" href="https://sena10x.github.io/skill-sheet/">
+<div class="art blue"><svg aria-hidden="true" viewBox="0 0 400 300"><g transform="rotate(7 250 200)"><rect x="196" y="52" width="180" height="255" fill="#06388a"/><rect x="190" y="44" width="180" height="255" fill="#dfe9ff"/><g fill="#9db8ec"><rect x="208" y="70" width="70" height="7"/><rect x="208" y="96" width="144" height="4"/><rect x="208" y="110" width="144" height="4"/><rect x="208" y="124" width="120" height="4"/><rect x="208" y="150" width="144" height="4"/><rect x="208" y="164" width="96" height="4"/></g></g>
+<g transform="rotate(-4 130 190)"><rect x="46" y="40" width="196" height="277" fill="#06388a"/><rect x="38" y="32" width="196" height="277" fill="#fff"/><text x="54" y="62" font-size="15" font-weight="700" fill="#111" letter-spacing="5">履歴書</text><g fill="none" stroke="#111" stroke-width="1.4"><path d="M54 76H166V148H54ZM54 92H166M54 120H166M54 166H218V292H54ZM54 184H218M54 202H218M54 220H218M54 238H218M54 256H218M54 274H218M88 166V292M108 166V292"/><rect x="176" y="70" width="42" height="56" stroke-dasharray="3 3"/></g><circle cx="197" cy="92" r="9" fill="#0a6cff"/><path d="M181 125a16 17 0 0 1 32 0z" fill="#0a6cff"/><g fill="#111"><rect x="60" y="102" width="62" height="8"/><rect x="60" y="131" width="84" height="5"/><rect x="116" y="191" width="70" height="4"/><rect x="116" y="209" width="84" height="4"/><rect x="116" y="227" width="58" height="4"/></g></g></svg>
+</div>
+<h2>skill-sheet</h2>
+<p class="need"><span lang="ja">履歴書と職務経歴書を、書いたらすぐ出せる形に。</span><span lang="en">A Japanese résumé, ready to hand in.</span></p>
+</a>
+<p><span lang="ja">エンジニア向け。A4の仕上がりを見ながら書いて、PDFで保存できます。</span><span lang="en">For engineers. Write beside an A4 preview and save it as a PDF.</span></p>
+<p class="go"><a href="https://sena10x.github.io/skill-sheet/"><span lang="ja">使ってみる</span><span lang="en">Open the tool</span><span class="vh"> skill-sheet</span></a><a href="https://github.com/SENA10X/skill-sheet" aria-label="skill-sheet GitHub">GitHub</a></p>
+<p class="meta"><time datetime="2026-10-02"><span lang="ja">2026年10月2日</span><span lang="en">Oct 2, 2026</span></time><span>Web</span><span>日本語</span></p>
+</article>
+<article>
+<a class="open" href="https://github.com/SENA10X/mp4-to-ifo/releases">
+<div class="art black"><svg aria-hidden="true" viewBox="0 0 400 300"><defs><clipPath id="d"><circle cx="230" cy="168" r="122"/></clipPath></defs><circle cx="230" cy="168" r="122" fill="#c9cdd3"/><g clip-path="url(#d)"><path d="M230 168 60 60 130-10Z" fill="#f6f7f8"/><path d="M230 168 400 276 330 346Z" fill="#f6f7f8"/><path d="M230 168 330-10 400 40Z" fill="#9aa1ab"/><path d="M230 168 130 346 60 296Z" fill="#9aa1ab"/><path d="M230 168 60 60 40 100Z" fill="#0a6cff"/><path d="M230 168 400 276 420 236Z" fill="#0a6cff"/></g><g fill="none" stroke="#fff" stroke-opacity=".55"><circle cx="230" cy="168" r="104"/><circle cx="230" cy="168" r="86"/><circle cx="230" cy="168" r="68"/></g><circle cx="230" cy="168" r="42" fill="#e9ebee"/><circle cx="230" cy="168" r="30" fill="none" stroke="#9aa1ab" stroke-width="1.5"/><circle cx="230" cy="168" r="15" fill="#111"/><g transform="translate(34 40)"><path d="M0 0H66L88 22V108H0Z" fill="#fff"/><path d="M66 0V22H88Z" fill="#9aa1ab"/><path d="M32 40 62 58 32 76Z" fill="#0a6cff"/></g></svg>
+</div>
+<h2>mp4-to-ifo</h2>
+<p class="need"><span lang="ja">「DVDの形式でください」に、すぐ応える。</span><span lang="en">When someone asks for “a DVD file”.</span></p>
+</a>
+<p><span lang="ja">MP4を入れるだけで、DVD用のファイルに変換し、ソフト上で検証します。DVDプレーヤーの実機では未検証です。</span><span lang="en">Drop in an MP4. It converts to DVD-Video and verifies the files in software. Not yet tested on physical players.</span></p>
+<p class="go"><a href="https://github.com/SENA10X/mp4-to-ifo/releases"><span lang="ja">ダウンロードへ</span><span lang="en">Get the app</span><span class="vh"> mp4-to-ifo</span></a><a href="https://github.com/SENA10X/mp4-to-ifo" aria-label="mp4-to-ifo GitHub">GitHub</a></p>
+<p class="meta"><time datetime="2026-09-24"><span lang="ja">2026年9月24日</span><span lang="en">Sep 24, 2026</span></time><span>Mac (Apple Silicon)・Beta</span><span>日本語 / English</span></p>
+</article>
+<article>
+<a class="open" href="https://sena10x.github.io/caffeine-check/">
+<div class="art grey"><svg aria-hidden="true" viewBox="0 0 400 300"><ellipse cx="190" cy="262" rx="128" ry="11" fill="#000" opacity=".14"/><path d="M262 104h26a42 42 0 0 1 0 84h-34" fill="none" stroke="#fff" stroke-width="20"/><path d="M262 104h26a42 42 0 0 1 0 84h-34" fill="none" stroke="#111" stroke-width="1.6" transform="translate(0 0)" opacity="0"/><path d="M92 62H272L258 236Q256 260 232 260H132Q108 260 106 236Z" fill="#fff"/><path d="M96.800 122H267.200L258 236Q256 260 232 260H132Q108 260 106 236Z" fill="#2a1a12"/><path d="M96.800 122H267.200L266 136H98Z" fill="#5a3a28"/><path d="M80 98H330" stroke="#0a6cff" stroke-width="3"/><path d="M330 90l16 8-16 8z" fill="#0a6cff"/><g stroke="currentColor" stroke-width="2"><path d="M68 62V260M68 62h-12M68 95h-7M68 128h-12M68 161h-7M68 194h-12M68 227h-7M68 260h-12"/></g></svg>
+</div>
+<h2>caffeine-check</h2>
+<p class="need"><span lang="ja">今日のカフェイン、あとどれくらい？</span><span lang="en">How much caffeine so far today?</span></p>
+</a>
+<p><span lang="ja">飲んだものを足すと、1日の目安と比べられます。</span><span lang="en">Add what you drank and compare it with the daily guideline.</span></p>
+<p class="go"><a href="https://sena10x.github.io/caffeine-check/"><span lang="ja">使ってみる</span><span lang="en">Open the tool</span><span class="vh"> caffeine-check</span></a><a href="https://github.com/SENA10X/caffeine-check" aria-label="caffeine-check GitHub">GitHub</a></p>
+<p class="meta"><time datetime="2026-09-11"><span lang="ja">2026年9月11日</span><span lang="en">Sep 11, 2026</span></time><span>Web</span><span>日本語 / English</span></p>
+</article>
+<article>
+<a class="open" href="https://sena10x.github.io/overlay-guide/">
+<div class="art grey"><svg aria-hidden="true" viewBox="0 0 400 300"><defs><clipPath id="o"><rect x="40" y="60" width="320" height="180"/></clipPath></defs><g clip-path="url(#o)"><rect x="40" y="60" width="320" height="180" fill="#cfd6df"/><circle cx="253" cy="120" r="24" fill="#fff"/><path d="M40 190 110 128 168 178 226 142 360 214V240H40Z" fill="#8d97a5"/><path d="M40 214Q130 176 220 206T360 196V240H40Z" fill="#3b424d"/><path d="M140 204v-34m0 0-10 34m10-34 10 34" stroke="#111" stroke-width="5" stroke-linecap="round" fill="none"/><circle cx="146.700" cy="162" r="7" fill="#111"/></g><g fill="none" stroke="#0a6cff" stroke-width="2"><rect x="40" y="60" width="320" height="180"/><path d="M146.700 60V240M253.300 60V240M40 120H360M40 180H360"/><rect x="56" y="69" width="288" height="162" stroke-dasharray="6 5"/><path d="M192 150h16M200 142v16"/></g><g fill="none" stroke="currentColor" stroke-width="2"><path d="M40 40v10M40 45H360M360 40v10"/></g></svg>
+</div>
+<h2>overlay-guide</h2>
+<p class="need"><span lang="ja">動画の構図を、重ねて確かめる。</span><span lang="en">Check the framing by laying a guide on top.</span></p>
+</a>
+<p><span lang="ja">三分割やセーフエリアの線を、透明なPNGで書き出します。</span><span lang="en">Thirds, cinema ratios and safe areas as a transparent PNG.</span></p>
+<p class="go"><a href="https://sena10x.github.io/overlay-guide/"><span lang="ja">使ってみる</span><span lang="en">Open the tool</span><span class="vh"> overlay-guide</span></a><a href="https://github.com/SENA10X/overlay-guide" aria-label="overlay-guide GitHub">GitHub</a><a href="https://www.npmjs.com/package/overlay-guide" aria-label="overlay-guide npm">npm</a></p>
+<p class="meta"><time datetime="2026-09-06"><span lang="ja">2026年9月6日</span><span lang="en">Sep 6, 2026</span></time><span>Web / CLI</span><span>English</span></p>
+</article>
+<article>
+<a class="open" href="https://sena10x.github.io/strip-alpha/">
+<div class="art black"><svg aria-hidden="true" viewBox="0 0 400 300"><defs><pattern id="c" width="24" height="24" patternUnits="userSpaceOnUse" x="80" y="30"><rect width="24" height="24" fill="#fff"/><path d="M0 0h12v12H0zM12 12h12v12H12z" fill="#b9bec6"/></pattern><clipPath id="s"><rect x="80" y="30" width="240" height="240"/></clipPath></defs><g clip-path="url(#s)"><rect x="80" y="30" width="120" height="240" fill="url(#c)"/><rect x="200" y="30" width="120" height="240" fill="#fff"/><circle cx="200" cy="150" r="78" fill="#0a6cff"/><path d="M200 72a78 78 0 0 1 0 156z" fill="#0757d1"/></g><path d="M200 14V286" stroke="#fff" stroke-width="3"/><path d="M200 14V286" stroke="#111" stroke-width="1"/><g transform="translate(200 150)"><circle r="17" fill="#fff"/><path d="M-4-6-10 0l6 6M4-6l6 6-6 6" fill="none" stroke="#111" stroke-width="2.200"/></g></svg>
+</div>
+<h2>strip-alpha</h2>
+<p class="need"><span lang="ja">透明情報のせいで、画像が受け付けられない。</span><span lang="en">Your PNG was rejected for having alpha.</span></p>
+</a>
+<p><span lang="ja">PNGからアルファチャンネルだけを取り除きます。</span><span lang="en">Removes the alpha channel. That’s it.</span></p>
+<p class="go"><a href="https://sena10x.github.io/strip-alpha/"><span lang="ja">使ってみる</span><span lang="en">Open the tool</span><span class="vh"> strip-alpha</span></a><a href="https://github.com/SENA10X/strip-alpha" aria-label="strip-alpha GitHub">GitHub</a><a href="https://www.npmjs.com/package/strip-alpha" aria-label="strip-alpha npm">npm</a></p>
+<p class="meta"><time datetime="2026-09-03"><span lang="ja">2026年9月3日</span><span lang="en">Sep 3, 2026</span></time><span>Web / CLI</span><span>English</span></p>
+</article>
+</main>
+<footer>
+<strong>神は細部に宿る。</strong>
+<div>
+<p><span lang="ja">どれも無料で、登録はいりません。ファイルや入力した内容は端末の中で処理します。skill-sheetのGitHub下書きだけは、入力したユーザー名をGitHubに問い合わせます。</span><span lang="en">Everything is free and needs no account. Files and entries are processed on your device. Only the optional GitHub draft in skill-sheet sends the username you type to GitHub.</span></p>
+<p><span lang="ja">Web版は、匿名の利用状況をGoogle Analyticsで計測しています。</span><span lang="en">The web tools measure anonymous usage with Google Analytics.</span></p>
+<p><a href="https://github.com/SENA10X">GitHub</a></p>
+</div>
+</footer>
+<script>
+{
+  const root = document.documentElement;
+  const set = (l) => { root.lang = l; };
+  let saved = null;
+  try { saved = localStorage.getItem('lang'); } catch {}
+  set(saved ?? (navigator.language.startsWith('ja') ? 'ja' : 'en'));
+  document.getElementById('lang').addEventListener('click', () => {
+    set(root.lang === 'ja' ? 'en' : 'ja');
+    try { localStorage.setItem('lang', root.lang); } catch {}
+  });
+}
+</script>
+</body>
+</html>
